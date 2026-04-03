@@ -1,0 +1,500 @@
+   23  make
+   24  bin/ci -i testcases/week4/sqrt.s
+   25  ci_reference -i testcases/week4/sqrt.s
+   26  make test_week4
+   27  make test_hashtable
+   28  bin/ci -i testcases/week4/b.gt_err.s
+   29  ci_reference -i testcases/week4/b.gt_err.s
+   30  make
+   31  make
+   32  make
+   33  make
+   34  bin/ci -i testcases/week4/b.gt_err.s
+   35  make
+   36  bin/ci -i testcases/week4/b.gt_err.s
+   37  make test_week4
+   38  bin/ci -i testcases/week4/sqrt.s
+   39  ci_reference -i testcases/week4/sqrt.s
+   40  make
+   41  bin/ci -i testcases/week4/sqrt.s
+   42  make
+   43  bin/ci -i testcases/week4/sqrt.s
+   44  make
+   45  make test_week4
+   46  bin/ci -i testcases/week4/sqrt.s
+   47  make
+   48  make test_week4
+   49  make
+   50  make
+   51  make
+   52  make
+   53  make test_week4
+   54  bin/ci -i testcases/week4/b.ls.s
+   55  bin/ci -i testcases/week4/b.s
+   56  bin/ci -i testcases/week4/b.It.s
+   57  bin/ci -i testcases/week4/b.lt.s
+   58  make
+   59  bin/ci -i testcases/week4/b.lt.s
+   60  make test_week4
+   61  make
+   62  make test_week4
+   63  make
+   64  make test_week4
+   65  make
+   66  make test_week4
+   67  make
+   68  make test_week4
+   69  make
+   70  make test_week4
+   71  bin/ci -i testcases/week4/b.eq.s
+   72  make
+   73  make test_week4
+   74  make
+   75  make test_week4
+   76  make
+   77  make test_week4
+   78  make
+   79  make test_week4
+   80  make
+   81  make test_week4
+   82  make
+   83  make test_week4
+   84  make
+   85  make test_week4
+   86  make
+   87  make test_week4
+   88  make
+   89  make
+   90  make test_week4
+   91  make
+   92  make test_week4
+   93  make
+   94  make test_week4
+   95  make
+   96  make test_week4
+   97  make
+   98  make test_week4
+   99  make clean
+  100  make
+  101  make test_week4
+  102  make
+  103  make test_week4
+  104  make
+  105  make test_week4
+  106  make
+  107  make
+  108  bin/ci -i testcases/week4/call_err2.s
+  109  ci_reference -i testcases/week4/call_err2.s
+  110  make
+  111  make test_week4
+  112  bin/ci -i testcases/week4/b.gt_err.s
+  113  ci_reference -i testcases/week4/b.gt_err.s
+  114  make
+  115  bin/ci -i testcases/week4/b.gt_err.s
+  116  ci_reference -i testcases/week4/b.gt_err.s
+  117  bin/ci -i testcases/week4/call_err2.s
+  118  make test)week4
+  119  make test week4
+  120  make test_week4
+  121  make
+  122  make test_week4
+  123  ci_reference -i testcases/week4/call_err2.s
+  124  bin/ci -i testcases/week4/call.s
+  125  ci_reference -i testcases/week4/call.s
+  126  make
+  127  bin/ci -i testcases/week4/call.s
+  128  make test_week4
+  129  bin/ci -i testcases/week4/collatz_recursize.s
+  130  bin/ci -i testcases/week4/collatz_recursive.s
+  131  ci_reference -i testcases/week4/collatz_recursive.s
+  132  make
+  133  bin/ci -i testcases/week4/collatz_recursive.s
+  134  make test_week4
+  135  bin/ci -i testcases/week4/fib_recursive.s
+  136  ci_reference -i testcases/week4/fib_recursive.s
+  137  make clean
+  138  make
+  139  make test_week4
+  140  make
+  141  make test_week4
+  142  make
+  143  make test_week4
+  144  make
+  145  make
+  146  make test_week4
+  147  make
+  148  make test_week4
+  149  make
+  150  make test_week4
+  151  bin/ci -i testcases/week4/fib_recursive.s
+  152  make
+  153  bin/ci -i testcases/week4/fib_recursive.s
+  154  make test_week4
+  155  make
+  156  make test_week4
+  157  make
+  158  make test_week4
+  159  make
+  160  make test_week4
+  161  make
+  162  make test_week4
+  163  make
+  164  make test_week4
+  165  make
+  166  make test_week4
+  167  make
+  168  bin/ci -i testcases/week4/b.eq.s
+  169  make
+  170  make
+  171  bin/ci -i testcases/week4/b.eq.s
+  172  make
+  173  make
+  174  bin/ci -i testcases/week4/b.eq.s
+  175  make test_week4
+  176  make
+  177  make test_week4
+  178  make
+  179  make test_week4
+  180  make
+  181  make test_week4
+  182  make clean
+  183  make
+  184  make test_week4
+  185  make
+  186  make test_week4
+  187  make
+  188  make test_week4
+  189  make
+  190  make
+  191  make test_week4
+  192  make
+  193  make test_week4
+  194  make
+  195  make
+  196  make test_week4
+  197  make
+  198  make test_week4
+  199  make
+  200  make
+  201  make test_week4
+  202  make
+  203  make test_week4
+  204  make
+  205  make test_week4
+  206  make
+  207  make test_week4
+  208  make
+  209  make test_week4
+  210  make
+  211  make test_week4
+  212  make test_week4
+  213  make
+  214  make test_hashtable
+  215  make
+  216  make
+  217  make
+  218  make test_hashtable
+  219  make
+  220  make
+  221  make test_week4
+  222  make
+  223  make test_week4
+  224  make
+  225  make
+  226  make test_week4
+  227  MAKE
+  228  make
+  229  make test_week4
+  230  make test_week4
+  231  make
+  232  make test_week4
+  233  make
+  234  make test_week4
+  235  make
+  236  make test_week4
+  237  make
+  238  make test_week4
+  239  make test_week4
+  240  make clean
+  241  make test_week4
+  242  make
+  243  make test_week4
+  244  make test_week4
+  245  make
+  246  make test_hashtable
+  247  make test_week4
+  248  make
+  249  make
+  250  make
+  251  make test_week4
+  252  make
+  253  make test_week4
+  254  make
+  255  make test_week4
+  256  make
+  257  make
+  258  make test_week4
+  259  make test_hashtable
+  260  make
+  261  make test_week4
+  262  make clean
+  263  make test_week4
+  264  make
+  265  make test_week4
+  266  make
+  267  make
+  268  make
+  269  make
+  270  make test_week4
+  271  make
+  272  make test_week4
+  273  make
+  274  make test_week3
+  275  make
+  276  make test_week3
+  277  make
+  278  git clone https://github.com/cs429-sp2026/mm-lab-HealedBee
+  279  make
+  280  ./runner oom_easy.rep
+  281  ./runner
+  282  make heap_runner
+  283  ./heap_runner
+  284  make
+  285  ./heap_runner
+  286  make heap_runner
+  287  ./heap_runner
+  288  make heap_runner
+  289  ./heap_runner
+  290  make
+  291  python3 driver.py -w1
+  292  make
+  293  make
+  294  python3 driver.py -w1
+  295  make
+  296  python3 driver.py -w1
+  297  make
+  298  python3 driver.py -w1
+  299  make
+  300  python3 driver.py -w1
+  301  make
+  302  python3 driver.py -w1
+  303  make
+  304  python3 driver.py -w1
+  305  make
+  306  python3 driver.py -w1
+  307  make
+  308  make
+  309  python3 driver.py -w2
+  310  python3 driver.py
+  311  make
+  312  python3 driver.py
+  313  make
+  314  make
+  315  python3 driver.py
+  316  make
+  317  make
+  318  make
+  319  make
+  320  python3 driver.py
+  321  make
+  322  python3 driver.py
+  323  make
+  324  python3 driver.py
+  325  make
+  326  python3 driver.py
+  327  make
+  328  python3 driver.py
+  329  make
+  330  python3 driver.py
+  331  make
+  332  python3 driver.py
+  333  make clean
+  334  make all
+  335  python3 driver.py
+  336  python3 driver.py -w1
+  337  make
+  338  python3 driver.py -w1
+  339  make
+  340  make
+  341  python3 driver.py -w1
+  342  ./runner -r ./traces/week1/short1.rep
+  343  make
+  344  gcc -g -fsanitize=address umalloc.c csbrk.c -o test && ./runner -r ./traces/week1/short1.rep
+  345  gcc -g -fsanitize=address umalloc.c -o test && ./runner -r ./traces/week1/short1.rep
+  346  make clean && make CFLAGS="-g -fsanitize=address -fno-omit-frame-pointer"
+  347  ./runner -r ./traces/week1/short1.rep 2>&1 | head -50
+  348  make
+  349  make clean
+  350  make
+  351  make
+  352  ./runner -r ./traces/week1/short1.rep
+  353  make clean
+  354  make
+  355  ./runner -r ./traces/week1/short1.rep
+  356  ./runner -r ./traces/week1/short1.rep 2>&1 | head -30
+  357  ./runner -r ./traces/week1/short1.rep 2>&1 | head -30
+  358  ./runner -r ./traces/week1/short1.rep 2>&1 | head -30
+  359  make clean
+  360  make
+  361  make clean && make CFLAGS="-g -fsanitize=address -fno-omit-frame-pointer"
+  362  gcc -g -fsanitize=address umalloc.c -o test && ./runner -r ./traces/week1/short1.rep
+  363  gcc -g -fsanitize=address umalloc.c -o test && ./runner -r ./traces/week1/short1.rep
+  364  make clean && make CFLAGS="-g -fsanitize=address" && ./runner -r ./traces/week1/short1.rep 2>&1
+  365  make clean && make CFLAGS="-g -fsanitize=address" && ./runner -r ./traces/week1/short1.rep 2>&1
+  366  makemake clean && make CFLAGS="-g -fsanitize=address" && ./runner -r ./traces/week1/short1.rep 2>&1
+  367  make clean && make CFLAGS="-g -fsanitize=address" && ./runner -r ./traces/week1/short1.rep 2>&1
+  368  make
+  369  make clean
+  370  make
+  371  make clean && make CFLAGS="-g -fsanitize=address" && ./runner -r ./traces/week1/short1.rep 2>&1
+  372  make clean && make CFLAGS="-g -fsanitize=address" && ./runner -r ./traces/week1/short1.rep 2>&1
+  373  make clean && make CFLAGS="-g -fsanitize=address" && ./runner -r ./traces/week1/short1.rep 2>&1
+  374  make clean && make CFLAGS="-g -fsanitize=address" && ./runner -r ./traces/week1/short1.rep 2>&1
+  375  make clean && make CFLAGS="-g -fsanitize=address" && ./runner -r ./traces/week1/short1.rep 2>&1
+  376  make clean && make CFLAGS="-g -fsanitize=address" && ./runner -r ./traces/week1/short1.rep 2>&1
+  377  make clean && make CFLAGS="-g -fsanitize=address" && ./runner -r ./traces/week1/short1.rep 2>&1
+  378  make clean && make CFLAGS="-g -fsanitize=address" && ./runner -r ./traces/week1/short1.rep 2>&1
+  379  make clean && make CFLAGS="-g -fsanitize=address" && ./runner -r ./traces/week1/short1.rep 2>&1
+  380  cat csbrk.c
+  381  make clean && make && ./runner -r ./traces/week1/short1.rep 2>&1 | head -20
+  382  make clean && make && ./runner -r ./traces/week1/short1.rep
+  383  make clean && make && ./runner -r ./traces/week1/short1.rep
+  384  make clean && make && ./runner -r ./traces/week1/short1.rep
+  385  make
+  386  python3 driver.py 
+  387  make
+  388  ./runner -d
+  389  make
+  390  ./runner -d
+  391  make clean
+  392  make
+  393  ./runner -d
+  394  make clean
+  395  make
+  396  ./runner -d
+  397  ./runner -d
+  398  make clean
+  399  make
+  400  ./runner -d
+  401  gcc -g -o test_alloc test_alloc.c umalloc.c csbrk.c -Wall -Wextra -O0
+  402  gdb ./runner.c
+  403  gdb ./runner.c
+  404  make
+  405  make c
+  406  make
+  407  gdb ./runner.c
+  408  gdb ./runner.c
+  409  gdb ./runner
+  410  make
+  411  make clean
+  412  make all
+  413  ./runner -d
+  414  gdb /runner
+  415  gdb ./runner
+  416  make
+  417  ./runner -d
+  418  make clean
+  419  make
+  420  ./runner -d
+  421  make clean
+  422  make
+  423  ./runner -d
+  424  make
+  425  ./runner -d
+  426  python3 driver.py
+  427  make
+  428  python3 driver.py
+  429  python3 driver.py
+  430  git clone https://github.com/cs429-sp2026/ac-lab-HealedBee
+  431  cd ~/.ssh/
+  432  exit
+  433  mkdir -p ~/.ssh
+  434  mv yourEID_ac_429 ~/.ssh/
+  435  chmod 600 ~/.ssh/yourEID_ac_429
+  436  mkdir -p ~/.ssh
+  437  mv am236987_ac_429
+  438  mkdir -p ~/.ssh
+  439  mv am236987_ac_429 ~/.ssh/
+  440  cd ~/.ssh/
+  441  find
+  442  find .
+  443  start .
+  444  explorer .
+  445  logout
+  446  exit
+  447  git clon
+  448  git clone git@github.com:HealedBee/CLTP.git
+  449  ssh-keygen -t ed25519 -C "your_email@example.com"
+  450  clip < ~/.ssh/id_ed25519.pub
+  451  cat ~/.ssh/id_ed25519.pub
+  452  git clone git@github.com:HealedBee/CLTP.git
+  453  bin/orderlogs
+  454  cd f2025e1-b-master
+  455  bin/orderlogs
+  456  bin/orderlogs
+  457  make spinosaurus
+  458  make trike
+  459  bin/orderlogs
+  460  touch .aicheck
+  461  make raptor
+  462  make stego
+  463  chmod +x ./ref_order
+  464  make stego
+  465  gdb bin/orderlogs
+  466  make spinosaurus
+  467  make trike
+  468  make stego
+  469  gdb bin/orderlogs
+  470  make spinosaurus
+  471  make trike
+  472  make stego
+  473  gdb bin/orderlogs
+  474  make spinosaurus
+  475  make trike
+  476  make stego
+  477  gdb bin/orderlogs
+  478  make spinosaurus
+  479  make trike
+  480  make stego
+  481  make spinosaurus
+  482  make stego
+  483  make spinosaurus
+  484  make trike
+  485  make stego
+  486  make spinosaurus
+  487  make trike
+  488  make stego
+  489  cd f2025e1-b-master/f2025-b-master
+  490  cd f2025e1-b-master/f2025ei-b-master
+  491  cd f2025e1-b-master/f20251i-b-master
+  492  cd f2025e1-b-master/f2025e1-b-master
+  493  make stego
+  494  cd f2025e1-b-master/f2025e1-b-master
+  495  make stego
+  496  history
+  497  history > shell_logs.txt
+  498  cd ..
+  499  rm -rf f2025e1-b-master
+  500  git clone git@github.com:HealedBee/CLTP2.git
+  501  make snarfs
+  502  make subway
+  503  make mikes
+  504  make cheba
+  505  chmod +x ./ref_sb
+  506  make cheba
+  507  gdb rm -f bin/sb
+  508  make cheba
+  509  gdb rm -f bin/sb
+  510  make snarfs
+  511  make potbelly
+  512  make cheba
+  513  bin/sb
+  514  gdb bin/sb
+  515  make snarfs
+  516  make potbelly
+  517  make cheba
+  518  gdb bin/sb
+  519  make snarfs
+  520  make potbelly
+  521  make cheba
+  522  history > shell_logs.txt
